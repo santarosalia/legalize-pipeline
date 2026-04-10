@@ -2,13 +2,13 @@ name: Daily Precedents Update
 
 on:
   schedule:
-    - cron: '0 6 * * *' # 15:00 KST (UTC+9)
+    - cron: "0 6 * * *" # 15:00 KST (UTC+9)
   workflow_dispatch:
     inputs:
       days:
-        description: 'Lookback days'
+        description: "Lookback days"
         required: false
-        default: '30'
+        default: "30"
 
 permissions:
   contents: write
@@ -19,7 +19,7 @@ concurrency:
 
 jobs:
   update:
-    runs-on: self-hosted
+    runs-on: ubuntu-latest
     timeout-minutes: 120
 
     steps:

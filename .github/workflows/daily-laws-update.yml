@@ -2,7 +2,7 @@ name: Daily Laws Update
 
 on:
   schedule:
-    - cron: '0 4 * * *' # 13:00 KST (UTC+9)
+    - cron: "0 4 * * *" # 13:00 KST (UTC+9)
   workflow_dispatch:
 
 permissions:
@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   update:
-    runs-on: self-hosted
+    runs-on: ubuntu-latest
     timeout-minutes: 60
 
     steps:

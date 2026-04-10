@@ -4,13 +4,13 @@ on:
   workflow_dispatch:
     inputs:
       law_type:
-        description: '법령구분 필터 (e.g. 법률, 대통령령)'
+        description: "법령구분 필터 (e.g. 법률, 대통령령)"
         required: false
-        default: ''
+        default: ""
       limit:
-        description: '최대 import 건수'
+        description: "최대 import 건수"
         required: false
-        default: ''
+        default: ""
 
 permissions:
   contents: write
@@ -21,7 +21,7 @@ concurrency:
 
 jobs:
   import:
-    runs-on: self-hosted
+    runs-on: ubuntu-latest
     timeout-minutes: 360
 
     steps:
